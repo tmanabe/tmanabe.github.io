@@ -5,8 +5,8 @@ next_lang: '<a href="./index.html">English edition</a>'
 h1:        '真鍋 知博 (Manabe, Tomohiro)'
 ---
 
-*   [LINEヤフー株式会社](https://www.lycorp.co.jp/ja/) メディア・検索ドメイン 広告SBU
-    *   102-8282 東京都千代田区紀尾井町1-3 東京ガーデンテラス紀尾井町 紀尾井タワー
+*   [LINEヤフー株式会社](https://www.lycorp.co.jp/ja/) メディア・検索ドメイン サイエンスSBU
+    *   東京都港区赤坂2-17-22 赤坂トラストタワー
 *   [京都大学](http://www.kyoto-u.ac.jp/)博士（情報学），[社会情報学専攻](http://www.soc.i.kyoto-u.ac.jp/)，2016
 *   [京都大学](http://www.kyoto-u.ac.jp/)修士（情報学），[社会情報学専攻](http://www.soc.i.kyoto-u.ac.jp/)，2013
 *   [京都大学](http://www.kyoto-u.ac.jp/)学士（工学），[情報学科](http://www.s-im.t.kyoto-u.ac.jp/ja)，2011

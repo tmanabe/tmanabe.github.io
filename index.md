@@ -6,7 +6,7 @@ h1:        'Tomohiro Manabe'
 ---
 
 *   [LY Corporation](https://www.lycorp.co.jp/en/)
-    *   Kioi Tower, Tokyo Garden Terrace Kioicho, 1-3 Kioicho, Chiyodaku, Tokyo 102-8282 Japan
+    *   Akasaka Trust Tower, 2-17-22 Akasaka, Minatoku, Tokyo Japan
 *   Doctor of Informatics in Social Informatics ([Kyoto University](http://www.kyoto-u.ac.jp/en/), 2016)
 *   Master of Informatics in Social Informatics ([Kyoto University](http://www.kyoto-u.ac.jp/en/), 2013)
 *   Bachelor of Engineering in Informatics and Mathematical Science ([Kyoto University](http://www.kyoto-u.ac.jp/en/), 2011)
