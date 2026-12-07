@@ -73,13 +73,13 @@ h1:        'Tomohiro Manabe'
 * SIGIR 2020, 2021 (short paper)
 * SIGIR 2022 (long paper)
 * CIKM 2023, 2024 (applied research papers)
-* CIKM 2025 (full research papers)
+* CIKM 2025, 2026 (full research papers)
 
 
 ### Guest Lecturer
 
-* Information Access System at [University of Hyogo](https://www.u-hyogo.ac.jp/english/index.html) (2021-2025)
-* Data Mining and Machine Learning at [Sizuoka University](https://www.shizuoka.ac.jp/english/) (2024, 2025)
+* Information Access System at [University of Hyogo](https://www.u-hyogo.ac.jp/english/index.html) (2021-2026)
+* Data Mining and Machine Learning at [Sizuoka University](https://www.shizuoka.ac.jp/english/) (2024-2026)
 
 
 ## Links

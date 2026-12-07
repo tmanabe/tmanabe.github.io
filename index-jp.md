@@ -52,7 +52,8 @@ h1:        '真鍋 知博 (Manabe, Tomohiro)'
 |2021  (R3).10. 1|-|2023  (R5). 9.30|：|ヤフー株式会社 テクノロジーグループ サイエンス統括本部|
 |2021  (R3).10. 1|-|2024  (R6). 8.31|：|[株式会社ZOZO](https://corp.zozo.com/)（兼務）|
 |2023  (R5).10. 1|-|2025  (R7). 9.30|：|[LINEヤフー株式会社](https://www.lycorp.co.jp/ja/) データグループ データサイエンス統括本部|
-|2025  (R7).10. 1|-|現在            |：|同社 メディア・検索ドメイン 広告SBU|
+|2025  (R7).10. 1|-|2026  (R8). 3.31|：|同社 メディア・検索ドメイン 広告SBU|
+|2026  (R8). 4. 1|-|現在            |：|同ドメイン サイエンスSBU|
 
 
 ## その他の活動
@@ -87,13 +88,13 @@ h1:        '真鍋 知博 (Manabe, Tomohiro)'
 * SIGIR 2020, 2021 (short paper)
 * SIGIR 2022 (long paper)
 * CIKM 2023, 2024 (applied research papers)
-* CIKM 2025 (full research papers)
+* CIKM 2025, 2026 (full research papers)
 
 
 ### 非常勤講師
 
-* [兵庫県立大学](https://www.u-hyogo.ac.jp/) 情報アクセスシステム (2021-2025)
-* [静岡大学](https://www.shizuoka.ac.jp/) データマイニングと機械学習 (2024, 2025)
+* [兵庫県立大学](https://www.u-hyogo.ac.jp/) 情報アクセスシステム (2021-2026)
+* [静岡大学](https://www.shizuoka.ac.jp/) データマイニングと機械学習 (2024-2026)
 
 
 ## 受賞
